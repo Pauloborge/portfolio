@@ -1,0 +1,19 @@
+body{
+  
+background-color: black;
+color: white;
+text-align: center;
+font-style: oblique;
+flex: 100cm
+}
+
+h1{text-shadow: 12px 12px 0px rgba(255, 255, 255, 0.5);
+    color: rgb(254, 255, 201);
+    
+}
+h2{text-shadow: 12px 12px 0px rgba(255, 255, 255, 0.5);
+  text-decoration: underline;
+}
+
+p{
+    font-size: 25px;}
